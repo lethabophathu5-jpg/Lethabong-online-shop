@@ -96,8 +96,10 @@ footer {
 <h2>INUKA Liquid Lipsticks</h2>
 <img src="Screenshot_20261211_064802_Chrome.jpg" alt="INUKA Liquid Lipsticks" style="width:100%;max-width:300px;">
 <p class="price">R125 each</p>
-  <input type="number" id="lipQty" value="1" min="1" style="width:60px;">
-<button onclick="addToCart('INUKA Liquid Lipsticks',125,document.getElementById('lipQty').value)">Add to Cart</button>
+  <button type="button" onclick="document.getElementById('lipQty').stepDown()">−</button>
+<input type="number" id="lipQty" value="1" min="1" style="width:50px;text-align:center;">
+<button type="button" onclick="document.getElementById('lipQty').stepUp()">+</button>
+<button type="button" onclick="addToCart('INUKA Liquid Lipsticks',125,document.getElementById('lipQty').value)">Add to Cart</button>
 </div>
 <div class="product">
 <h2>Imperial Grace for Her Parfum 50ml</h2>
