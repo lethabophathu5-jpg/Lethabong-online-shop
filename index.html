@@ -106,12 +106,13 @@ footer {
   <h2>Imperial Grace for Her Parfum 50ml</h2>
   <img src="imperial-grace.jpg" alt="Imperial Grace" style="width:100%;max-width:300px;">
   <p class="price">R450</p>
+    <div class="quantity">
+<button type="button" onclick="document.getElementById('imperialQty').stepDown()">−</button>
+<input type="number" id="imperialQty" value="1" min="1" style="width:60px;text-align:center;">
+<button type="button" onclick="document.getElementById('imperialQty').stepUp()">+</button>
+</div>
 
-  <div class="quantity">
-    <button type="button" onclick="document.getElementById('imperialQty').stepDown()">−</button>
-    <input type="number" id="imperialQty" value="1" min="1" style="width:60px;">
-    <button type="button" onclick="document.getElementById('imperialQty').stepUp()">+</button>
-  </div>
+  
     <button type="button" onclick="addToCart('Imperial Grace for Her Parfum 50ml',450,document.getElementById('imperialQty').value)">Add to Cart</button>
 
 
