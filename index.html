@@ -85,10 +85,12 @@ footer {
 <h2>EasyGrow Hair Oil & Hairfood Combo</h2>
   <img src="file_0000000054f88211ba21c6d5758ee8f8.png" alt="EasyGrow Hair Oil and Hairfood Combo" style="width:100%;max-width:300px;">
 <p class="price">R120</p>
- <button type="button" onclick="document.getElementById('easyQty').stepDown()">−</button>
+  <div class="quantity">
+<button type="button" onclick="document.getElementById('easyQty').stepDown()">−</button>
 <input type="number" id="easyQty" value="1" min="1" style="width:50px;text-align:center;">
 <button type="button" onclick="document.getElementById('easyQty').stepUp()">+</button>
-<button onclick="addToCart('EasyGrow Hair Oil & Hairfood Combo',120,document.getElementById('easyQty').value)">Add to Cart</button> 
+<button type="button" onclick="addToCart('EasyGrow Hair Oil & Hairfood Combo',120,document.getElementById('easyQty').value)">Add to Cart</button>
+</div>
 </div>
 <div class="product">
 <h2>INUKA Liquid Lipsticks</h2>
