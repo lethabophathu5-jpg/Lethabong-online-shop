@@ -121,8 +121,12 @@ footer {
 <h2>Eternal Bliss for Her Parfum 50ml</h2>
 <img src="eternal-bliss.jpg" alt="Eternal Bliss Perfume" style="width:100%;max-width:300px;">
 <p class="price">R450</p>
-    <input type="number" id="eternalQty" value="1" min="1" style="width:60px;">
-<button onclick="addToCart('Eternal Bliss for Her Parfum 50ml',450,document.getElementById('eternalQty').value)">Add to Cart</button>
+    <div class="quantity">
+<button type="button" onclick="document.getElementById('eternalQty').stepDown()">−</button>
+<input type="number" id="eternalQty" value="1" min="1" style="width:60px;text-align:center;">
+<button type="button" onclick="document.getElementById('eternalQty').stepUp()">+</button>
+</div>
+  <button type="button" onclick="addToCart('Eternal Bliss for Her Parfum 50ml',450,document.getElementById('eternalQty').value)">Add to Cart</button>
 </div>
   
   <div class="product">
