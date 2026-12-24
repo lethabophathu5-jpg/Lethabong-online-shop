@@ -101,12 +101,20 @@ footer {
 <button type="button" onclick="document.getElementById('lipQty').stepUp()">+</button>
 <button type="button" onclick="addToCart('INUKA Liquid Lipsticks',125,document.getElementById('lipQty').value)">Add to Cart</button>
 </div>
-<div class="product">
-<h2>Imperial Grace for Her Parfum 50ml</h2>
-<img src="imperial-grace.jpg" alt="Imperial Grace Perfume" style="width:100%;max-width:300px;">
-<p class="price">R450</p>
-  <input type="number" id="imperialQty" value="1" min="1" style="width:60px;">
-<button onclick="addToCart('Imperial Grace for Her Parfum 50ml',450,document.getElementById('imperialQty').value)">Add to Cart</button>
+
+  <div class="product">
+  <h2>Imperial Grace for Her Parfum 50ml</h2>
+  <img src="imperial-grace.jpg" alt="Imperial Grace" style="width:100%;max-width:300px;">
+  <p class="price">R450</p>
+
+  <div class="quantity">
+    <button type="button" onclick="document.getElementById('imperialQty').stepDown()">−</button>
+    <input type="number" id="imperialQty" value="1" min="1" style="width:60px;">
+    <button type="button" onclick="document.getElementById('imperialQty').stepUp()">+</button>
+  </div>
+    <button type="button" onclick="addToCart('Imperial Grace for Her Parfum 50ml',450,document.getElementById('imperialQty').value)">Add to Cart</button>
+
+
 </div>
   <div class="product">
 <h2>Eternal Bliss for Her Parfum 50ml</h2>
