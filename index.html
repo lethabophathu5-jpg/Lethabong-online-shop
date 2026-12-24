@@ -2,31 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lethabong Trading</title>
 
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#fffaf6;color:#30233c}
-header{background:#35164f;color:white;text-align:center;padding:25px}
-header h1{color:#f5d477;margin:0}
-nav{background:#4b2865;text-align:center;padding:15px}
-nav a{color:white;text-decoration:none;margin:12px;font-size:18px}
-.hero{text-align:center;padding:50px 15px;background:linear-gradient(120deg,#f2e4f4,#fff0d5)}
-.hero h2{font-size:30px;color:#51286c}
-.button,.buy{display:inline-block;background:#c69b32;color:white;padding:13px 22px;border:0;border-radius:25px;text-decoration:none;font-size:16px}
-section{padding:25px 15px;max-width:1000px;margin:auto}
-h2{text-align:center;color:#51286c}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:white;border:1px solid #eee;border-radius:16px;padding:22px;text-align:center;box-shadow:0 3px 12px #ddd}
-.card h3{font-size:19px}
-.price{font-size:24px;font-weight:bold;color:#a77d20}
-.buy{border-radius:8px;background:#51286c;cursor:pointer}
-#cart{background:#f3eaf7;border-radius:15px;padding:20px;margin:25px auto}
-.cart-row{padding:12px 0;border-bottom:1px solid #ddd}
-.cart-row button{margin-left:8px}
-.checkout{background:#168b49;color:white;padding:15px;border:0;border-radius:8px;font-size:17px;width:100%;margin-top:15px}
-footer{background:#35164f;color:white;text-align:center;padding:30px}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf6;
+  color: #33213e;
+  text-align: center;
+}
+header {
+  background: #54276b;
+  color: white;
+  padding: 25px 10px;
+}
+nav {
+  background: #3d204e;
+  padding: 15px 5px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
+h2 { color: #54276b; margin-top: 35px; }
+.product, .cart-box {
+  background: white;
+  margin: 20px;
+  padding: 25px 12px;
+  border-radius: 18px;
+  border: 1px solid #eee3d9;
+}
+.price {
+  color: #a27b24;
+  font-size: 25px;
+  font-weight: bold;
+}
+button {
+  background: #54276b;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 8px;
+}
+#cartItems { padding: 10px; }
+footer {
+  padding: 30px;
+  background: #54276b;
+  color: white;
+}
 </style>
 </head>
 
@@ -34,127 +63,47 @@ footer{background:#35164f;color:white;text-align:center;padding:30px}
 
 <header>
 <h1>LETHABONG TRADING</h1>
-<p>Beauty • Fragrance • Lifestyle</p>
+<p>Welcome to our online shop</p>
 </header>
 
 <nav>
 <a href="#home">Home</a>
 <a href="#shop">Shop</a>
-<a href="#cart">Cart</a>
+<a href="#cart">🛒 Cart</a>
 <a href="#contact">Contact</a>
 </nav>
 
-<div class="hero" id="home">
-<h2>A Little Luxury, Just for You</h2>
-<p>Discover beautiful products at lovely prices.</p>
-<a class="button" href="#shop">Explore Our Shop</a>
-</div>
+<section id="home">
+<h2>Welcome to Lethabong Trading</h2>
+<p>Quality products at affordable prices.</p>
+</section>
 
 <section id="shop">
 <h2>Our Products</h2>
 
-<div class="products">
-
-<div class="card">
-<h3>EasyGrow Hair Oil & Hairfood Combo</h3>
+<div class="product">
+<h2>EasyGrow Hair Oil & Hairfood Combo</h2>
 <p class="price">R120</p>
-<button class="buy" onclick="addToCart('EasyGrow Hair Oil & Hairfood Combo',120)">Add to Cart</button>
+<button onclick="addToCart('EasyGrow Hair Oil & Hairfood Combo',120)">Add to Cart</button>
 </div>
 
-<div class="card">
-<h3>INUKA Liquid Lipsticks</h3>
+<div class="product">
+<h2>INUKA Liquid Lipsticks</h2>
 <p class="price">R125 each</p>
-<button class="buy" onclick="addToCart('INUKA Liquid Lipstick',125)">Add to Cart</button>
+<button onclick="addToCart('INUKA Liquid Lipsticks',125)">Add to Cart</button>
 </div>
 
-<div class="card">
-<h3>PEACE Tissue Oil 100ml</h3>
+<div class="product">
+<h2>PEACE Tissue Oil 100ml</h2>
 <p class="price">R125</p>
-<button class="buy" onclick="addToCart('PEACE Tissue Oil 100ml',125)">Add to Cart</button>
+<button onclick="addToCart('PEACE Tissue Oil 100ml',125)">Add to Cart</button>
 </div>
 
-<div class="card">
-<h3>HOPE Tissue Oil 100ml</h3>
+<div class="product">
+<h2>HOPE Tissue Oil 100ml</h2>
 <p class="price">R125</p>
-<button class="buy" onclick="addToCart('HOPE Tissue Oil 100ml',125)">Add to Cart</button>
-</div>
-
+<button onclick="addToCart('HOPE Tissue Oil 100ml',125)">Add to Cart</button>
 </div>
 </section>
 
-<section id="cart">
-<h2>Your Shopping Cart</h2>
-<div id="cartItems">Your cart is empty.</div>
-<h3>Total: R<span id="total">0</span></h3>
-<button class="checkout" onclick="checkout()">ORDER ON WHATSAPP</button>
-</section>
-
-<section id="contact">
-<h2>Contact Lethabong Trading</h2>
-<p style="text-align:center">WhatsApp: 0608239361</p>
-</section>
-
-<footer>
-<p>© 2026 Lethabong Trading. All rights reserved.</p>
-</footer>
-
-<script>
-const phone="27608239361";
-let cart=[];
-
-function addToCart(name,price){
-let item=cart.find(p=>p.name===name);
-if(item){item.qty++;}
-else{cart.push({name,price,qty:1});}
-showCart();
-}
-
-function showCart(){
-let area=document.getElementById("cartItems");
-let total=0;
-
-if(cart.length===0){
-area.innerHTML="Your cart is empty.";
-}else{
-area.innerHTML=cart.map((item,i)=>{
-total+=item.price*item.qty;
-return `<div class="cart-row">
-${item.name}<br>
-R${item.price} × ${item.qty}
-<button onclick="changeQty(${i},1)">+</button>
-<button onclick="changeQty(${i},-1)">−</button>
-<button onclick="removeItem(${i})">Remove</button>
-</div>`;
-}).join("");
-}
-document.getElementById("total").textContent=total;
-}
-
-function changeQty(i,n){
-cart[i].qty+=n;
-if(cart[i].qty<=0)cart.splice(i,1);
-showCart();
-}
-
-function removeItem(i){
-cart.splice(i,1);
-showCart();
-}
-
-function checkout(){
-if(cart.length===0){
-alert("Your cart is empty. Please add a product first.");
-return;
-}
-let total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
-let message="Hello Lethabong Trading, I would like to place an order:\n\n";
-cart.forEach(p=>{
-message+=p.name+" x "+p.qty+" = R"+(p.price*p.qty)+"\n";
-});
-message+="\nTotal: R"+total;
-window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
-}
-</script>
-
-</body>
-</html>
+<section id
