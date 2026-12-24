@@ -87,7 +87,9 @@ footer {
 <p class="price">R120</p>
  
 <input type="number" id="easyQty" value="1" min="1" style="width:60px;">
-<button onclick="addToCart('EasyGrow Hair Oil & Hairfood Combo',120,document.getElementById('easyQty').value)">Add to Cart</button>
+<button type="button" onclick="document.getElementById('easyQty').stepDown()">−</button>
+<input type="number" id="easyQty" value="1" min="1" style="width:50px;text-align:center;">
+<button type="button" onclick="document.getElementById('easyQty').stepUp()">+</button>
 </div>
 <div class="product">
 <h2>INUKA Liquid Lipsticks</h2>
